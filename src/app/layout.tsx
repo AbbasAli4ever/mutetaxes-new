@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   title: "MuteTaxes – Legally Keep More of What Your Business Earns",
   description:
     "Restructure through Hong Kong and slash your tax bill from 25–40% to nearly zero. Done-for-you setup in under 3 weeks.",
+  icons: { icon: "/fevicon.png" },
 };
 
 export default function RootLayout({

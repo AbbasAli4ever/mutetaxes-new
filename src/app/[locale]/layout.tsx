@@ -43,7 +43,10 @@ const localeMeta: Record<Locale, { title: string; description: string }> = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = params.locale as Locale;
   if (!locales.includes(locale)) return {};
-  return localeMeta[locale] ?? localeMeta.en;
+  return {
+    ...(localeMeta[locale] ?? localeMeta.en),
+    icons: { icon: "/fevicon.png" },
+  };
 }
 
 export function generateStaticParams() {

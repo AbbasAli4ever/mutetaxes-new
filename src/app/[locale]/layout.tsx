@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export function generateStaticParams() {
-  return locales.map((locale) => ({ locale }));
+  return locales.filter((locale) => locale !== "en").map((locale) => ({ locale }));
 }
 
 export default function LocaleLayout({ children, params }: Props) {

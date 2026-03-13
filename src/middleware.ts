@@ -58,6 +58,9 @@ export function middleware(req: NextRequest) {
     locale = localeFromAcceptLanguage(req.headers.get("accept-language"));
   }
 
+  // English is served at root "/"
+  if (locale === "en") return NextResponse.next();
+
   const url = req.nextUrl.clone();
   url.pathname = `/${locale}`;
   return NextResponse.redirect(url);

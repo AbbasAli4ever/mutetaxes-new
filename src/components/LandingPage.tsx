@@ -15,7 +15,7 @@ const localeLabels: Record<Locale, string> = {
 };
 
 const localeHrefs: Record<Locale, string> = {
-  en: "/en", fr: "/fr", es: "/es", nl: "/nl", pt: "/pt", it: "/it",
+  en: "/", fr: "/fr", es: "/es", nl: "/nl", pt: "/pt", it: "/it",
 };
 
 export default function LandingPage({ t, locale }: Props) {

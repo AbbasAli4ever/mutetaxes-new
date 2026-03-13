@@ -1,7 +1,7 @@
-// Middleware handles geo-based redirect to the correct locale.
-// This file is a fallback in case middleware doesn't run (e.g. static export).
-import { redirect } from "next/navigation";
+import { getTranslation } from "@/lib/translations";
+import LandingPage from "@/components/LandingPage";
 
 export default function RootPage() {
-  redirect("/en");
+  const t = getTranslation("en");
+  return <LandingPage t={t} locale="en" />;
 }

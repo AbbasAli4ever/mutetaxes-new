@@ -134,7 +134,9 @@ export default function LandingPage({ t, locale }: Props) {
             {t.hero_sub}
           </p>
           <a
-            href="#book"
+            href="https://www.mutetaxes.com/company-formation"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-block font-body font-bold bg-accent text-bg-primary px-8 py-4 rounded-lg text-base transition-all hover:opacity-90 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(200,255,62,0.2)]"
           >
             {t.hero_cta}

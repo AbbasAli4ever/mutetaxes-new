@@ -62,7 +62,9 @@ export default function LandingPage({ t, locale }: Props) {
               )}
             </div>
             <a
-              href="#book"
+              href="https://calendly.com/numair-swiftnine/mute-taxes"
+            target="_blank"
+            rel="noopener noreferrer"
               className="font-body font-bold text-sm bg-accent text-bg-primary px-5 py-2.5 rounded-md transition-all hover:opacity-90 hover:-translate-y-px whitespace-nowrap"
             >
               {t.nav_cta}
@@ -103,7 +105,9 @@ export default function LandingPage({ t, locale }: Props) {
               ))}
             </div>
             <a
-              href="#book"
+              href="https://calendly.com/numair-swiftnine/mute-taxes"
+            target="_blank"
+            rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
               className="font-body font-bold text-sm bg-accent text-bg-primary px-5 py-3 rounded-md text-center transition-all hover:opacity-90"
             >
@@ -134,7 +138,7 @@ export default function LandingPage({ t, locale }: Props) {
             {t.hero_sub}
           </p>
           <a
-            href="https://www.mutetaxes.com/company-formation"
+            href="https://register.mutetaxes.com/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block font-body font-bold bg-accent text-bg-primary px-8 py-4 rounded-lg text-base transition-all hover:opacity-90 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(200,255,62,0.2)]"
@@ -240,7 +244,9 @@ export default function LandingPage({ t, locale }: Props) {
             ))}
           </ul>
           <a
-            href="#book"
+            href="https://calendly.com/numair-swiftnine/mute-taxes"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-block font-body font-bold bg-accent text-bg-primary px-8 py-4 rounded-lg text-base transition-all hover:opacity-90 hover:-translate-y-0.5"
           >
             {t.qual_cta}
@@ -331,7 +337,7 @@ export default function LandingPage({ t, locale }: Props) {
           </h2>
           <p className="font-body text-text-secondary text-[1.02rem] max-w-[580px] mx-auto mb-9 leading-[1.75]">{t.cta_sub}</p>
           <a
-            href="https://calendly.com/mutetaxes"
+            href="https://calendly.com/numair-swiftnine/mute-taxes"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block font-body font-bold bg-accent text-bg-primary px-10 py-4 rounded-lg text-[1.1rem] transition-all hover:opacity-90 hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(200,255,62,0.2)]"

@@ -42,6 +42,8 @@ export interface Translation {
   hero_h1_post: string;
   hero_sub: string;
   hero_cta: string;
+  whatsapp_cta: string;
+  book_cta: string;
   hero_micro: string;
 
   // Pain
@@ -113,6 +115,8 @@ const en: Translation = {
   hero_sub:
     "Hundreds of eCommerce entrepreneurs have already restructured through Hong Kong and slashed their tax bill from 25–40% down to nearly zero. Here's how they're doing it — and how we set everything up for you in under 3 weeks.",
   hero_cta: "Register Your Company Now",
+  whatsapp_cta: "Chat With Us On WhatsApp",
+  book_cta: "Book a Free Consultation",
   hero_micro: "No obligation · 30-minute consultation · Custom to your situation",
 
   pain_label: "The Problem Nobody Talks About",
@@ -291,6 +295,8 @@ const fr: Translation = {
   hero_sub:
     "Des centaines d'entrepreneurs eCommerce ont déjà restructuré via Hong Kong et réduit leur charge fiscale de 25–40% à quasiment zéro. Voici comment ils font — et comment nous mettons tout en place pour vous en moins de 3 semaines.",
   hero_cta: "Enregistrez votre société maintenant",
+  whatsapp_cta: "Discutez avec nous sur WhatsApp",
+  book_cta: "Réservez une consultation gratuite",
   hero_micro: "Sans engagement · Consultation de 30 minutes · Adaptée à votre situation",
 
   pain_label: "Le problème dont personne ne parle",
@@ -469,6 +475,8 @@ const es: Translation = {
   hero_sub:
     "Cientos de emprendedores de eCommerce ya se han reestructurado a través de Hong Kong y han reducido su carga fiscal del 25–40% a casi cero. Así es como lo hacen — y cómo lo configuramos todo para ti en menos de 3 semanas.",
   hero_cta: "Registra tu empresa ahora",
+  whatsapp_cta: "Chatea con nosotros en WhatsApp",
+  book_cta: "Reserva una consulta gratuita",
   hero_micro: "Sin compromiso · Consulta de 30 minutos · Personalizada a tu situación",
 
   pain_label: "El problema del que nadie habla",
@@ -647,6 +655,8 @@ const nl: Translation = {
   hero_sub:
     "Honderden eCommerce-ondernemers hebben al geherstructureerd via Hongkong en hun belastingdruk verlaagd van 25–40% naar vrijwel nul. Zo doen zij het — en zo regelen wij alles voor jou in minder dan 3 weken.",
   hero_cta: "Registreer uw bedrijf nu",
+  whatsapp_cta: "Chat met ons op WhatsApp",
+  book_cta: "Boek een gratis consultatie",
   hero_micro: "Vrijblijvend · 30 minuten · Op maat voor jouw situatie",
 
   pain_label: "Het probleem waar niemand over praat",
@@ -825,6 +835,8 @@ const pt: Translation = {
   hero_sub:
     "Centenas de empreendedores de eCommerce já se reestruturaram através de Hong Kong e reduziram sua carga tributária de 25–40% para quase zero. Veja como eles fazem — e como configuramos tudo para você em menos de 3 semanas.",
   hero_cta: "Registre sua empresa agora",
+  whatsapp_cta: "Fale conosco no WhatsApp",
+  book_cta: "Agende uma consulta gratuita",
   hero_micro: "Sem compromisso · Consulta de 30 minutos · Personalizada para sua situação",
 
   pain_label: "O problema de que ninguém fala",
@@ -1003,6 +1015,8 @@ const it: Translation = {
   hero_sub:
     "Centinaia di imprenditori eCommerce hanno già ristrutturato attraverso Hong Kong e ridotto il carico fiscale dal 25–40% a quasi zero. Ecco come lo fanno — e come configuriamo tutto per te in meno di 3 settimane.",
   hero_cta: "Registra la tua azienda ora",
+  whatsapp_cta: "Chatta con noi su WhatsApp",
+  book_cta: "Prenota una consulenza gratuita",
   hero_micro: "Senza impegno · Consulenza di 30 minuti · Su misura per la tua situazione",
 
   pain_label: "Il problema di cui nessuno parla",

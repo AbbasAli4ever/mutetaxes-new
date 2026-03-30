@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Playfair_Display } from "next/font/google";
 import Script from "next/script";
+import CookieBanner from "@/components/CookieBanner";
 import "../../styles/globals.css";
 
 const dmSans = DM_Sans({
@@ -55,6 +56,7 @@ export default function RootLayout({
         </noscript>
 
         {children}
+        <CookieBanner />
 
         {/* WhatsApp Tracker */}
         <Script

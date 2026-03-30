@@ -55,6 +55,25 @@ export default function RootLayout({
         </noscript>
 
         {children}
+
+        {/* WhatsApp Tracker */}
+        <Script
+          id="whatsapp-tracker"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `document.addEventListener('click', function(e) {
+  var link = e.target.closest('a');
+  var waUrlPart = "https://api.whatsapp.com/send";
+  if (link && link.href && link.href.includes(waUrlPart)) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      'event': 'whatsapp_lead_click',
+      'wa_url': link.href
+    });
+  }
+});`,
+          }}
+        />
       </body>
     </html>
   );

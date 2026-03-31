@@ -135,7 +135,7 @@ export default function LandingPage({ t, locale }: Props) {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
             <a
-              href="https://wa.me/447848102776"
+              href="https://api.whatsapp.com/send?phone=447853878323&text=Hi%20MuteTaxes!%20I%20run%20an%20online%20business%20and%20I%27m%20currently%20paying%20a%20lot%20in%20taxes.%20I%27m%20interested%20in%20reducing%20my%20taxes.%20Can%20you%20help%20me%20find%20out%20how%20much%20I%20could%20save%3F"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 font-body font-bold border-2 border-[#25D366] text-[#25D366] bg-[#25D366]/10 hover:bg-[#25D366]/20 px-7 py-4 rounded-lg text-base transition-all hover:-translate-y-0.5"
@@ -250,7 +250,7 @@ export default function LandingPage({ t, locale }: Props) {
           </ul>
           <div className="flex flex-col sm:flex-row items-start gap-3 sm:gap-4">
             <a
-              href="https://wa.me/447848102776"
+              href="https://api.whatsapp.com/send?phone=447853878323&text=Hi%20MuteTaxes!%20I%20run%20an%20online%20business%20and%20I%27m%20currently%20paying%20a%20lot%20in%20taxes.%20I%27m%20interested%20in%20reducing%20my%20taxes.%20Can%20you%20help%20me%20find%20out%20how%20much%20I%20could%20save%3F"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 font-body font-bold border-2 border-[#25D366] text-[#25D366] bg-[#25D366]/10 hover:bg-[#25D366]/20 px-7 py-4 rounded-lg text-base transition-all hover:-translate-y-0.5"
@@ -352,7 +352,7 @@ export default function LandingPage({ t, locale }: Props) {
           <p className="font-body text-text-secondary text-[1.02rem] max-w-[580px] mx-auto mb-9 leading-[1.75]">{t.cta_sub}</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
             <a
-              href="https://wa.me/447848102776"
+              href="https://api.whatsapp.com/send?phone=447853878323&text=Hi%20MuteTaxes!%20I%20run%20an%20online%20business%20and%20I%27m%20currently%20paying%20a%20lot%20in%20taxes.%20I%27m%20interested%20in%20reducing%20my%20taxes.%20Can%20you%20help%20me%20find%20out%20how%20much%20I%20could%20save%3F"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 font-body font-bold border-2 border-[#25D366] text-[#25D366] bg-[#25D366]/10 hover:bg-[#25D366]/20 px-7 py-4 rounded-lg text-base transition-all hover:-translate-y-0.5"
@@ -408,7 +408,7 @@ export default function LandingPage({ t, locale }: Props) {
 
       {/* ── FLOATING WHATSAPP ─────────────────────────────────────────── */}
       <a
-        href="https://wa.me/447848102776"
+        href="https://api.whatsapp.com/send?phone=447853878323&text=Hi%20MuteTaxes!%20I%20run%20an%20online%20business%20and%20I%27m%20currently%20paying%20a%20lot%20in%20taxes.%20I%27m%20interested%20in%20reducing%20my%20taxes.%20Can%20you%20help%20me%20find%20out%20how%20much%20I%20could%20save%3F"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"

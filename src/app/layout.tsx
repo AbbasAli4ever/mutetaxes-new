@@ -16,9 +16,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "MuteTaxes – Legally Keep More of What Your Business Earns",
+  title: "Hong Kong Company Formation & Tax Services | MuteTaxes",
   description:
-    "Restructure through Hong Kong and slash your tax bill from 25–40% to nearly zero. Done-for-you setup in under 3 weeks.",
+    "Get professional Hong Kong company formation, tax planning, bookkeeping, and compliance support for global entrepreneurs and e‑commerce businesses.",
   icons: { icon: "/fevicon.png" },
 };
 

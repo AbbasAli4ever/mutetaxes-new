@@ -404,6 +404,9 @@ export default function LandingPage({ t, locale }: Props) {
         <p className="font-body text-text-muted text-[0.8rem] max-w-[600px] mx-auto leading-[1.65]">
           {t.footer_text}
         </p>
+        <Link href="/privacy-policy" className="font-body text-text-muted text-[0.75rem] mt-4 hover:text-accent transition-colors underline underline-offset-2">
+          Privacy Policy
+        </Link>
       </footer>
 
       {/* ── FLOATING WHATSAPP ─────────────────────────────────────────── */}
@@ -439,7 +442,7 @@ export default function LandingPage({ t, locale }: Props) {
               ✕
             </button>
             <iframe
-              src="https://calendly.com/numair-swiftnine/mute-taxes"
+              src="https://calendly.com/d/cxy2-dy2-tqk/mutetaxes-consultation-call"
               className="w-full h-full border-0"
               title="Book a call"
             />

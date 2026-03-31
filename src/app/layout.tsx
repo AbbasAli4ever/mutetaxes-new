@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Playfair_Display } from "next/font/google";
 import Script from "next/script";
+import CookieBanner from "@/components/CookieBanner";
 import "../../styles/globals.css";
 
 const dmSans = DM_Sans({
@@ -55,6 +56,26 @@ export default function RootLayout({
         </noscript>
 
         {children}
+        <CookieBanner />
+
+        {/* WhatsApp Tracker */}
+        <Script
+          id="whatsapp-tracker"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `document.addEventListener('click', function(e) {
+  var link = e.target.closest('a');
+  var waUrlPart = "https://api.whatsapp.com/send";
+  if (link && link.href && link.href.includes(waUrlPart)) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      'event': 'whatsapp_lead_click',
+      'wa_url': link.href
+    });
+  }
+});`,
+          }}
+        />
       </body>
     </html>
   );
